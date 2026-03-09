@@ -1,38 +1,34 @@
-
 <main class="scenario-wrapper">
-    
-    <section class="current-step-area">
-        <div class="card main-card type-(: meta.get('view') :)">
+    <div class="cards-grid">
+        
+        <article class="card main-card type-(: meta.get('view') :)">
+           
             <div class="card-body">
-                <span class="step-indicator">Étape : (: node.id :)</span>
+                <span class="step-indicator">ID: (: node.id :)</span>
                 <h1>(: meta.get('title') :)</h1>
                 <p>(: meta.get('description') :)</p>
             </div>
-        </div>
-    </section>
+        </article>
 
-    <section class="choices-area">
-        <h2>Que voulez-vous faire ?</h2>
-        <div class="cards-grid">
-            (: if (isFinal) :)
-                <a href="/" class="card choice-card final">
+        (: if (isFinal) :)
+            <a href="/story" class="card choice-card final">
+                <div class="card-body">
+                    <h3>Fin</h3>
+                    <p>Retourner à l'accueil</p>
+                </div>
+            </a>
+        (: else :)
+            (: for edge in transitions :)
+                <a href="/story/step/(: edge.toNode :)" class="card choice-card">
                     <div class="card-body">
-                        <h3>Fin du parcours</h3>
-                        <p>Retourner à l'accueil</p>
+                        <span class="action-label">
+                            (: edge.label != null ? edge.label : "Continuer" :)
+                        </span>
+                        <p class="hint">⃔</p>
                     </div>
                 </a>
-            (: else :)
-                (: for edge in transitions :)
-                    <a href="/story/step/(: edge.toNode :)" class="card choice-card">
-                        <div class="card-body">
-                            <span class="action-label">
-                                (: edge.label != null ? edge.label : "Continuer" :)
-                            </span>
-                        </div>
-                    </a>
-                (: end :)
             (: end :)
-        </div>
-    </section>
+        (: end :)
 
+    </div>
 </main>

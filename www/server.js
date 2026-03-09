@@ -5901,8 +5901,12 @@ poscope_wire_Log.log = function(msg,$with,pos) {
 	return msg;
 };
 var routes_ScenarioRoute = function() {
-	var content = js_node_Fs.readFileSync("./www/statics/obsid.canvas",{ encoding : "utf8"});
-	this.canvas = new tink_json_Parser0().parse(content);
+	try {
+		var content = js_node_Fs.readFileSync("./www/statics/obsid.canvas",{ encoding : "utf8"});
+		this.canvas = new tink_json_Parser0().parse(content);
+	} catch( _g ) {
+		haxe_Log.trace("Impossible de charger le fichier obsid.canvas" + haxe_Exception.caught(_g).get_message(),{ fileName : "src/routes/ScenarioRoute.hx", lineNumber : 18, className : "routes.ScenarioRoute", methodName : "new"});
+	}
 };
 $hxClasses["routes.ScenarioRoute"] = routes_ScenarioRoute;
 routes_ScenarioRoute.__name__ = "routes.ScenarioRoute";
@@ -31346,7 +31350,7 @@ tink_web_routing_Router2.prototype = {
 			break;
 		case "application/x-www-form-urlencoded":case "multipart/form-data":
 			tmp = tink_core_Promise.next(ctx.parse(),function(pairs) {
-				return new tink_core__$Future_SyncFuture(new tink_core__$Lazy_LazyConst(new tink_querystring_Parser5(null,{ fileName : "src/routes/ScenarioRoute.hx", lineNumber : 44, className : "tink.web.routing.Router2", methodName : "handleAction"}).tryParse(tink_querystring_Pairs.ofIterable(pairs))));
+				return new tink_core__$Future_SyncFuture(new tink_core__$Lazy_LazyConst(new tink_querystring_Parser5(null,{ fileName : "src/routes/ScenarioRoute.hx", lineNumber : 51, className : "tink.web.routing.Router2", methodName : "handleAction"}).tryParse(tink_querystring_Pairs.ofIterable(pairs))));
 			});
 			break;
 		default:
@@ -31419,7 +31423,7 @@ views_Head.__interfaces__ = [poscope_wire_IHead];
 views_Head.prototype = {
 	render: function(scripts,styles,actions) {
 		var ret = tink_template_Html.buffer();
-		ret.out += "<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <!-- <script   src=\"https://code.jquery.com/jquery-3.3.1.slim.min.js\"   integrity=\"sha256-3edrmyuQ0w65f8gfBsqowzjJe2iM6n0nKciPUp8y+7E=\"   crossorigin=\"anonymous\"></script>  -->\n    <script src=\"https://cdn.jsdelivr.net/npm/jquery@3.3.1/dist/jquery.min.js\"></script> \n    <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdn.jsdelivr.net/npm/fomantic-ui@2.8.7/dist/semantic.min.css\">\n    <script src=\"https://cdn.jsdelivr.net/npm/fomantic-ui@2.8.7/dist/semantic.min.js\"></script>\n    <link rel=\"stylesheet\" href=\"https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css\" />\n    <!-- <script src=\"/hammer.min.js\"></script> -->\n    <meta http-equiv=\"X-UA-Compatible\" content=\"ie=edge\">\n    <title>inventaire</title>\n    <link href=\"/victorstyle/vide/extendsvide.css\" rel=\"stylesheet\"> \n    <link href=\"/style.css\" rel=\"stylesheet\">\n    ";
+		ret.out += "<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <!-- <script   src=\"https://code.jquery.com/jquery-3.3.1.slim.min.js\"   integrity=\"sha256-3edrmyuQ0w65f8gfBsqowzjJe2iM6n0nKciPUp8y+7E=\"   crossorigin=\"anonymous\"></script>  -->\n    <script src=\"https://cdn.jsdelivr.net/npm/jquery@3.3.1/dist/jquery.min.js\"></script> \n    <link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdn.jsdelivr.net/npm/fomantic-ui@2.8.7/dist/semantic.min.css\">\n    <script src=\"https://cdn.jsdelivr.net/npm/fomantic-ui@2.8.7/dist/semantic.min.js\"></script>\n    <link rel=\"stylesheet\" href=\"https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css\" />\n    <!-- <script src=\"/hammer.min.js\"></script> -->\n    <meta http-equiv=\"X-UA-Compatible\" content=\"ie=edge\">\n    <title>inventaire</title>\n    <link href=\"/victorstyle/vide/extendsvide.css\" rel=\"stylesheet\"> \n    <link href=\"/assets/style.css\" rel=\"stylesheet\">\n    <link href=\"/assets/cards.css\" rel=\"stylesheet\">\n    ";
 		var _g = 0;
 		while(_g < styles.length) {
 			var style = styles[_g];
@@ -31500,10 +31504,10 @@ $hxClasses["views.StepView"] = views_StepView;
 views_StepView.__name__ = "views.StepView";
 views_StepView.render = function(node,meta,transitions,isFinal) {
 	var ret = tink_template_Html.buffer();
-	ret.out += "\n<main class=\"scenario-wrapper\">\n    \n    <section class=\"current-step-area\">\n        <div class=\"card main-card type-";
+	ret.out += "<main class=\"scenario-wrapper\">\n    <div class=\"cards-grid\">\n        \n        <article class=\"card main-card type-";
 	var b = tink_template_Html.escape(meta.h["view"]);
 	ret.out += b;
-	ret.out += "\">\n            <div class=\"card-body\">\n                <span class=\"step-indicator\">Étape : ";
+	ret.out += "\">\n           \n            <div class=\"card-body\">\n                <span class=\"step-indicator\">ID: ";
 	var b = tink_template_Html.escape(node.id);
 	ret.out += b;
 	ret.out += "</span>\n                <h1>";
@@ -31512,26 +31516,26 @@ views_StepView.render = function(node,meta,transitions,isFinal) {
 	ret.out += "</h1>\n                <p>";
 	var b = tink_template_Html.escape(meta.h["description"]);
 	ret.out += b;
-	ret.out += "</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"choices-area\">\n        <h2>Que voulez-vous faire ?</h2>\n        <div class=\"cards-grid\">\n            ";
+	ret.out += "</p>\n            </div>\n        </article>\n\n        ";
 	if(isFinal) {
-		ret.out += "\n                <a href=\"/\" class=\"card choice-card final\">\n                    <div class=\"card-body\">\n                        <h3>Fin du parcours</h3>\n                        <p>Retourner à l'accueil</p>\n                    </div>\n                </a>\n            ";
+		ret.out += "\n            <a href=\"/story\" class=\"card choice-card final\">\n                <div class=\"card-body\">\n                    <h3>Fin</h3>\n                    <p>Retourner à l'accueil</p>\n                </div>\n            </a>\n        ";
 	} else {
-		ret.out += "\n                ";
+		ret.out += "\n            ";
 		var _g = 0;
 		while(_g < transitions.length) {
 			var edge = transitions[_g];
 			++_g;
-			ret.out += "\n                    <a href=\"/story/step/";
+			ret.out += "\n                <a href=\"/story/step/";
 			var b = tink_template_Html.escape(edge.toNode);
 			ret.out += b;
-			ret.out += "\" class=\"card choice-card\">\n                        <div class=\"card-body\">\n                            <span class=\"action-label\">\n                                ";
+			ret.out += "\" class=\"card choice-card\">\n                    <div class=\"card-body\">\n                        <span class=\"action-label\">\n                            ";
 			var b1 = edge.label != null ? tink_template_Html.escape(edge.label) : tink_template_Html.escape("Continuer");
 			ret.out += b1;
-			ret.out += "\n                            </span>\n                        </div>\n                    </a>\n                ";
+			ret.out += "\n                        </span>\n                        <p class=\"hint\">⃔</p>\n                    </div>\n                </a>\n            ";
 		}
-		ret.out += "\n            ";
+		ret.out += "\n        ";
 	}
-	ret.out += "</div>\n    </section>\n\n</main>\n";
+	ret.out += "</div>\n</main>";
 	return ret.out;
 };
 var views_IndexView = function() { };
@@ -31539,7 +31543,7 @@ $hxClasses["views.IndexView"] = views_IndexView;
 views_IndexView.__name__ = "views.IndexView";
 views_IndexView.render = function(roots) {
 	var ret = tink_template_Html.buffer();
-	ret.out += "\n<div class=\"welcome-screen\">\n    <h1>Choisissez un point de départ</h1>\n    <div class=\"cards-grid\">\n        ";
+	ret.out += "<div class=\"welcome-screen\">\n    <h1>Choisissez un point de départ</h1>\n    <div class=\"cards-grid\">\n        ";
 	var _g = 0;
 	while(_g < roots.length) {
 		var node = roots[_g];
@@ -31548,9 +31552,9 @@ views_IndexView.render = function(roots) {
 		var b = tink_template_Html.escape(node.id);
 		ret.out += b;
 		ret.out += "\" class=\"scenario-card\">\n                <div class=\"card-content\">\n                    <h2>";
-		var b1 = tink_template_Html.escape(node.text.split("\n")[0]);
+		var b1 = tink_template_Html.escape(HxOverrides.substr(node.text.split("\n")[0],0,40));
 		ret.out += b1;
-		ret.out += "</h2> \n                    <p>Cliquer pour commencer</p>\n                </div>\n            </a>\n        ";
+		ret.out += "</h2> \n                    <p>Commencer</p>\n                </div>\n            </a>\n        ";
 	}
 	ret.out += "\n    </div>\n</div>";
 	return ret.out;

@@ -1,13 +1,16 @@
 {
 	"nodes":[
-		{"id":"29c7af924d426136","x":320,"y":-220,"width":250,"height":60,"type":"text","text":"three"},
-		{"id":"57cbc0ccd8dfeee7","x":-100,"y":-40,"width":250,"height":60,"type":"text","text":"two_1"},
+		{"id":"57cbc0ccd8dfeee7","type":"text","text":"two_1","x":-100,"y":-40,"width":250,"height":60},
 		{"id":"625b8d7b2391f9fe","type":"text","text":"two_2","x":160,"y":-40,"width":250,"height":60},
-		{"id":"88f367ac5f0992bc","x":0,"y":-470,"width":250,"height":280,"type":"text","text":"title:two\n![[vibrant-pink-and-white-summer-flowering-cosmos-royalty-free-image-1653499726.jpg.avif]]\n"},
-		{"id":"748153a9ce16f6ed","x":-380,"y":-420,"width":250,"height":380,"type":"text","text":"title: Ma Super Carte\nview: standard\n---\n### Voici un titre en Markdown\n* Un point important\n* Un deuxième point\n\nTu peux même mettre des **mots en gras** ou des [liens](https://google.com)."}
+		{"id":"88f367ac5f0992bc","type":"text","text":"title:two\n![[vibrant-pink-and-white-summer-flowering-cosmos-royalty-free-image-1653499726.jpg.avif]]\n","x":0,"y":-470,"width":250,"height":280},
+		{"id":"748153a9ce16f6ed","type":"text","text":"title: Ma Super Carte\nview: standard\n---\n### Voici un titre en Markdown\n* Un point important\n* Un deuxième point\n\nTu peux même mettre des **mots en gras** ou des [liens](https://google.com).","x":-380,"y":-420,"width":250,"height":380},
+		{"id":"8d814ea7a7af1aa0","type":"text","text":"two_3","x":410,"y":-30,"width":250,"height":50},
+		{"id":"29c7af924d426136","type":"text","text":"three","x":360,"y":-360,"width":250,"height":60}
 	],
 	"edges":[
 		{"id":"8ba6ef659a9f05f4","fromNode":"88f367ac5f0992bc","fromSide":"bottom","toNode":"57cbc0ccd8dfeee7","toSide":"top","label":"casser"},
-		{"id":"87851ea7032ef9d3","fromNode":"88f367ac5f0992bc","fromSide":"bottom","toNode":"625b8d7b2391f9fe","toSide":"top","label":"reparer"}
+		{"id":"87851ea7032ef9d3","fromNode":"88f367ac5f0992bc","fromSide":"bottom","toNode":"625b8d7b2391f9fe","toSide":"top","label":"reparer"},
+		{"id":"aad98966ca62b323","fromNode":"88f367ac5f0992bc","fromSide":"bottom","toNode":"8d814ea7a7af1aa0","toSide":"top","label":"racheter"},
+		{"id":"aab5b69e9ff865ff","fromNode":"57cbc0ccd8dfeee7","fromSide":"bottom","toNode":"29c7af924d426136","toSide":"top","label":"to three"}
 	]
 }

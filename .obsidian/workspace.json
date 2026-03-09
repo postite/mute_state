@@ -15,9 +15,9 @@
               "state": {
                 "file": "www/statics/obsid.canvas",
                 "viewState": {
-                  "x": 31.51614555360286,
-                  "y": -72.7508486828678,
-                  "zoom": -0.5009007966518402
+                  "x": 140,
+                  "y": -225,
+                  "zoom": -0.7504804006406878
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -188,13 +188,16 @@
   },
   "active": "101e1efdabcf1ebe",
   "lastOpenFiles": [
+    "README.md",
+    "www/statics/obsid.canvas",
+    "www/statics/assets/cards.css",
+    "www/statics/assets/cards.less",
     "www/vibrant-pink-and-white-summer-flowering-cosmos-royalty-free-image-1653499726.jpg.avif",
     "src/views/indexview.tt",
     "src/views/stepview.tt",
     "src/views/Stepview.tt",
     "src/cross/ObsidTools.hx",
     "src/routes/ScenarioRoute.hx",
-    "src/model/Obsid.hx",
-    "www/statics/obsid.canvas"
+    "src/model/Obsid.hx"
   ]
 }

@@ -9,8 +9,15 @@ class ScenarioRoute {
 
     public function new() {
         // Charger le fichier une seule fois au démarrage
-        var content = sys.io.File.getContent("./www/statics/obsid.canvas");
-        this.canvas = tink.Json.parse(content);
+        try {
+            var content = sys.io.File.getContent("./www/statics/obsid.canvas");
+            this.canvas = tink.Json.parse(content);
+        }
+        catch (e) {
+            // Fichier introuvable
+            trace( "Impossible de charger le fichier obsid.canvas" + e.message);
+        }
+        
     }
 
 

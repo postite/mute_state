@@ -10,7 +10,8 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>inventaire</title>
     <link href="/victorstyle/vide/extendsvide.css" rel="stylesheet"> 
-    <link href="/style.css" rel="stylesheet">
+    <link href="/assets/style.css" rel="stylesheet">
+    <link href="/assets/cards.css" rel="stylesheet">
     (:for style in styles:)
     <link rel="stylesheet" href="(:style:)">
     (:end :)

@@ -1,12 +1,11 @@
-
 <div class="welcome-screen">
     <h1>Choisissez un point de départ</h1>
     <div class="cards-grid">
         (: for node in roots :)
             <a href="/story/step/(: node.id :)" class="scenario-card">
                 <div class="card-content">
-                    <h2>(: node.text.split('\n')[0] :)</h2> 
-                    <p>Cliquer pour commencer</p>
+                    <h2>(: node.text.split('\n')[0].substr(0, 40) :)</h2> 
+                    <p>Commencer</p>
                 </div>
             </a>
         (: end :)
