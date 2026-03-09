@@ -1,0 +1,5 @@
+-lib jQueryExtern
+-lib coconut.ui
+-cp /Users/postite/Documents/LAB/fomantic/src/
+-D fomantic=0.0.14 
+--macro Sys.println("haxe_libraries/fomantic.hxml:4: [Warning] Using dev version of library fomantic")

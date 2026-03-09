@@ -1,0 +1,7 @@
+-lib tink_anon
+-lib tink_http_middleware
+-lib tink_template
+-lib tink_core
+-cp /Users/postite/Documents/LAB/poscope/src/
+-D poscope=0.0.4
+--macro Sys.println("haxe_libraries/poscope.hxml:6: [Warning] Using dev version of library poscope")

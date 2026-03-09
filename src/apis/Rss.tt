@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>(:t.title:)-(:filter:)</title>
+    <link>http://postapi.postite.com/nano/rss</link>
+    <description>(:t.description:)</description>
+    <language>en</language>
+    <copyright>(:t.authors:)</copyright>
+(: for i in t.items :)
+    <item>
+      <title>(:i.title:)</title>
+      <description>(:i.content_html:)</description>
+      <link>(:i.url:)</link>
+      <guid>(:untyped(i).guid:)</guid>
+      <pubDate>(:i.date_published:)</pubDate>
+      <enclosure length="(:i.attachments[0].duration_in_seconds:)" type="audio/mpeg"
+url="(:i.attachments[0].url:)" />
+    </item>
+(:end:)
+  </channel>
+</rss>

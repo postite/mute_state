@@ -1,0 +1,7 @@
+# @install: lix --silent download "gh://github.com/haxetink/tink_sql#c940d97060d99b5aaee762e63a85e3cea32bef34" into tink_sql/0.0.0-alpha.0/github/c940d97060d99b5aaee762e63a85e3cea32bef34
+-lib tink_macro
+-lib tink_spatial
+-lib tink_streams
+-lib tink_url
+-cp ${HAXE_LIBCACHE}/tink_sql/0.0.0-alpha.0/github/c940d97060d99b5aaee762e63a85e3cea32bef34/src
+-D tink_sql=0.0.0-alpha.0

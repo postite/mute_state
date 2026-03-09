@@ -1,0 +1,5 @@
+# @install: lix --silent download "gh://github.com/benmerckx/image#0cf34364070f8d96e9a2106cadddf106dd0b1468" into image/0.2.0/github/0cf34364070f8d96e9a2106cadddf106dd0b1468
+-lib asys
+-lib tink_core
+-cp ${HAXE_LIBCACHE}/image/0.2.0/github/0cf34364070f8d96e9a2106cadddf106dd0b1468/src
+-D image=0.2.0

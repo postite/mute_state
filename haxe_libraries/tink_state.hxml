@@ -1,0 +1,4 @@
+# @install: lix --silent download "gh://github.com/haxetink/tink_state#a7ce1b2b8fcc9dcb7b60e1586e62d24907ce81fc" into tink_state/1.0.0-beta.3/github/a7ce1b2b8fcc9dcb7b60e1586e62d24907ce81fc
+-lib tink_core
+-cp ${HAXE_LIBCACHE}/tink_state/1.0.0-beta.3/github/a7ce1b2b8fcc9dcb7b60e1586e62d24907ce81fc/src
+-D tink_state=1.0.0-beta.3

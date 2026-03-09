@@ -1,0 +1,4 @@
+# @install: lix --silent download "gh://github.com/haxetink/tink_slice#6d1e632a50c030280223a7478b2b59203f7373df" into tink_slice/0.2.0/github/6d1e632a50c030280223a7478b2b59203f7373df
+-lib tink_core
+-cp ${HAXE_LIBCACHE}/tink_slice/0.2.0/github/6d1e632a50c030280223a7478b2b59203f7373df/src
+-D tink_slice=0.2.0

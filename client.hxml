@@ -1,0 +1,26 @@
+-cp extern
+-lib cocomantic
+-cp src
+-D client
+-w -WVarInit
+-w -WDeprecated
+#-lib hammerjs
+-D analyzer-optimize
+-lib tink_core
+-lib postite_core
+-lib tink_template
+-lib random
+-lib poscope
+
+-lib tink_web
+-lib qrec
+--times
+--macro js.jquery.Config.addPlugin('uiplug.FomanticPlugin')
+-lib cix
+--debug
+-lib tink_json
+-lib compiletime
+-lib coconut.vdom
+-lib jQueryExtern
+-main app.Client
+-js www/statics/client.js

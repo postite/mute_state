@@ -1,0 +1,5 @@
+-lib tink_core
+-lib why-qrcode
+-cp /Users/postite/Documents/LAB/QREC/src
+-D qrec=0.0.0
+--macro Sys.println("haxe_libraries/qrec.hxml:4: [Warning] Using dev version of library qrec")

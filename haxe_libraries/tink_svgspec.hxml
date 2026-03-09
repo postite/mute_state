@@ -1,0 +1,3 @@
+# @install: lix --silent download "gh://github.com/haxetink/tink_svgspec#baf402b90e732695f1b7f7c10fad6b3c65f916a4" into tink_svgspec/0.0.1/github/baf402b90e732695f1b7f7c10fad6b3c65f916a4
+-cp ${HAXE_LIBCACHE}/tink_svgspec/0.0.1/github/baf402b90e732695f1b7f7c10fad6b3c65f916a4/src
+-D tink_svgspec=0.0.1

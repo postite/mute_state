@@ -1,0 +1,7 @@
+# @install: lix --silent download "gh://github.com/fponticelli/thx.format#1a52e986dc620ea708fad18704fdce25538b7b0c" into thx.format/0.6.0/github/1a52e986dc620ea708fad18704fdce25538b7b0c
+-lib thx.core
+-lib thx.culture
+-cp ${HAXE_LIBCACHE}/thx.format/0.6.0/github/1a52e986dc620ea708fad18704fdce25538b7b0c/src
+-D thx.format=0.6.0
+-D thx_format
+-lib thx.culture

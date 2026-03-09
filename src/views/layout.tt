@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr">
+(:head:)
+<body>
+    
+    <div id="maincontainer" id="(:id:)" class="(:id:)">
+        (:header:)
+        <div id="container">
+           (:aside:)
+            <div id="content" class="">
+                (: viewContent :)
+            </div>
+            <div class="edits">
+                <a href="/edit/"  class="edit_btn">edit</a>
+            </div>
+        </div>
+        (: footer :)
+    </div>
+</body>
+
+</html>

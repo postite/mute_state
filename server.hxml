@@ -1,0 +1,46 @@
+-cp extern
+-lib tink_sql
+-cp src
+-lib postite_core
+-lib qrec
+-lib mots
+-D analyzer-optimize
+-lib postite_mimo
+-lib tink_web
+-lib markdown
+-lib image
+-lib tink_anon
+-lib tink_json
+-lib poscope
+-lib tink_http_middleware
+-lib tink_pure
+-lib thx.core
+-lib why-email
+-lib tink_anon
+-lib jsonwebtoken
+-lib tink_multipart
+-lib random
+-lib thx.core
+-lib thx.format
+-lib thx.culture
+-D no-deprecation-warnings
+-lib HtmlParser
+-lib jsonwebtoken
+-lib  tink_template
+-D tink_template_pos=off
+#--macro tink.Template.addFlavor('moustache', '{{', '}}')`
+-D server
+-D sql_debug
+-D busboy
+-lib asys
+#-D develop_mode
+--debug
+-D no-deprecation-warnings
+-w -WVarInit
+
+-lib hxnodejs
+-main app.Server
+--js www/server.js
+# --cmd cp package.json www/package.json
+# -cmd cp package-lock.json www/package-lock.json
+# #-cmd cp sketchomaton.db www/sketchomaton.db

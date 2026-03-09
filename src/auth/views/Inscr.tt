@@ -1,0 +1,11 @@
+(: public static function render():)
+<div class="page inscription main noloco">
+   
+   <div class="sections">
+      <section>
+         <h2>inscription</h2>
+         <div class="cocobox"></div>
+      </section>
+   </div> 
+</div>
+(:end:)

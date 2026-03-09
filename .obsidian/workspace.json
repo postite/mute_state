@@ -1,0 +1,200 @@
+{
+  "main": {
+    "id": "d0ae6e4e62ff3ab8",
+    "type": "split",
+    "children": [
+      {
+        "id": "503b3fd5a18db9f7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "101e1efdabcf1ebe",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "www/statics/obsid.canvas",
+                "viewState": {
+                  "x": 31.51614555360286,
+                  "y": -72.7508486828678,
+                  "zoom": -0.5009007966518402
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "obsid"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ecc5f45bfc13bdaf",
+    "type": "split",
+    "children": [
+      {
+        "id": "4c73773247038fdd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4f91ec8d601aeb33",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "23debf53df3fbb93",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ab2cb9155f6e32bc",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8f736f0af9f3778c",
+    "type": "split",
+    "children": [
+      {
+        "id": "f13f609eb81e8e4d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "79295878f60d4f70",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "www/statics/obsid.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for obsid"
+            }
+          },
+          {
+            "id": "10794b392a912d48",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "www/statics/obsid.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from obsid"
+            }
+          },
+          {
+            "id": "e5454d9368cbab51",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b6280a56e95251cf",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "6956ba0e5201f092",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "www/statics/obsid.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of obsid"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "101e1efdabcf1ebe",
+  "lastOpenFiles": [
+    "www/vibrant-pink-and-white-summer-flowering-cosmos-royalty-free-image-1653499726.jpg.avif",
+    "src/views/indexview.tt",
+    "src/views/stepview.tt",
+    "src/views/Stepview.tt",
+    "src/cross/ObsidTools.hx",
+    "src/routes/ScenarioRoute.hx",
+    "src/model/Obsid.hx",
+    "www/statics/obsid.canvas"
+  ]
+}
